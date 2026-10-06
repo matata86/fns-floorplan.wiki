@@ -1,1 +1,1 @@
-[Documentation site](https://matata86.github.io/fns-floorplan/) | [Repository](https://github.com/matata86/fns-floorplan) | [Issues](https://github.com/matata86/fns-floorplan/issues)
+[Documentation site](https://matata86.github.io/fns-floorplan/) | [Repository](https://github.com/matata86/fns-floorplan) | [Issues](https://github.com/matata86/fns-floorplan/issues) | Support: [Ko-fi](https://ko-fi.com/matata86) · [PayPal](https://paypal.me/matata86) · [Bitcoin](https://matata86.github.io/fns-floorplan/support/)

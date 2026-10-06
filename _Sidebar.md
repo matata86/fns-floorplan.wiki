@@ -31,6 +31,7 @@
 - [The sidebar entry is missing](Help-Sidebar-Entry-Missing)
 - [Something else does not work](Help-Still-Not-Working)
 - [The card says it is waiting for the integration](Help-Waiting-For-Integration)
+- [Support](Support)
 
 **Česky**
 
@@ -63,6 +64,7 @@
 - [V postranním menu chybí položka](CS-Help-Sidebar-Entry-Missing)
 - [Něco jiného nefunguje](CS-Help-Still-Not-Working)
 - [Karta hlásí, že čeká na integraci](CS-Help-Waiting-For-Integration)
+- [Podpora](CS-Support)
 
 **Deutsch**
 
@@ -95,3 +97,37 @@
 - [Der Seitenleisten-Eintrag fehlt](DE-Help-Sidebar-Entry-Missing)
 - [Etwas anderes funktioniert nicht](DE-Help-Still-Not-Working)
 - [Die Karte meldet, dass sie auf die Integration wartet](DE-Help-Waiting-For-Integration)
+- [Unterstützung](DE-Support)
+
+**Polski**
+
+- [FNS Floorplan – pomoc](PL-Overview)
+- [Instalacja](PL-Installation)
+- [Szybki start](PL-Quick-Start)
+- [Przegląd edytora](PL-Editor)
+- [Pomieszczenia](PL-Editor-Rooms)
+- [Drzwi i okna](PL-Editor-Openings)
+- [Elementy](PL-Editor-Items)
+- [Reguły](PL-Editor-Rules)
+- [Karta](PL-Card)
+- [Panel pomieszczenia](PL-Room-Panel)
+- [Odkurzacz](PL-Robot-Vacuum)
+- [Historia i kontrola](PL-History)
+- [Format planu](PL-Reference-Plan-Format)
+- [Websocket API](PL-Reference-Websocket-Api)
+- [FAQ i rozwiązywanie problemów](PL-FAQ)
+- [Lista zmian](PL-Changelog)
+- [Karta nie jest znaleziona po instalacji](PL-Help-Card-Not-Found)
+- [Pojawia się „Custom element doesn't exist” lub błąd konfiguracji](PL-Help-Custom-Element-Missing)
+- [Brakuje ikon](PL-Help-Icons-Missing)
+- [Niektóre teksty nie są przetłumaczone](PL-Help-Languages)
+- [Światło nie świeci w kolorze, jakiego oczekuję](PL-Help-Light-Wrong-Colour)
+- [Karta pokazuje starą wersję po aktualizacji](PL-Help-Old-Version-After-Update)
+- [Karta działa wolno lub się zacina](PL-Help-Performance)
+- [Zapis zgłasza, że plan w międzyczasie się zmienił (konflikt)](PL-Help-Plan-Conflict)
+- [Plan jest pusty](PL-Help-Plan-Empty)
+- [Reguła nie działa](PL-Help-Rule-Not-Applied)
+- [Brakuje pozycji w pasku bocznym](PL-Help-Sidebar-Entry-Missing)
+- [Coś innego nie działa](PL-Help-Still-Not-Working)
+- [Karta pisze, że czeka na integrację](PL-Help-Waiting-For-Integration)
+- [Wsparcie](PL-Support)

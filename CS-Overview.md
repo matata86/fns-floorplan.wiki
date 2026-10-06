@@ -10,6 +10,9 @@ Najdeš tu návody ke kartě a editoru i řešení nejčastějších problémů.
 > **Zeptej se na GitHubu:**
 > Nenašel se tvůj problém? [Založ nové issue](https://github.com/matata86/fns-floorplan/issues) na GitHubu, nebo si nejdřív vyzkoušej [živé demo](https://matata86.github.io/fns-floorplan/demo/), běží v něm skutečná karta s vymyšlenými stavy.
 
+> **Líbí se ti FNS Floorplan?:**
+> Podpoř ho přes [Ko-fi](https://ko-fi.com/matata86), [PayPal](https://paypal.me/matata86) nebo [Bitcoinem](CS-Support).
+
 ## Začínáme
 - [Instalace](CS-Installation)
 - [Rychlý start: první půdorys asi za deset kroků](CS-Quick-Start)
