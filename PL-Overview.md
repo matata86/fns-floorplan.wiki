@@ -29,6 +29,7 @@ Znajdziesz tu przewodniki po karcie i edytorze oraz rozwiązania najczęstszych 
 - [Drzwi i okna](PL-Editor-Openings)
 - [Elementy](PL-Editor-Items)
 - [Reguły](PL-Editor-Rules)
+- [Wygląd](PL-Editor-Look)
 - [Historia i kontrola](PL-History)
 
 ## Odkurzacz

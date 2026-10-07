@@ -22,6 +22,23 @@ Plan to jeden obiekt JSON przechowywany w `.storage/fns_floorplan`. Edytor go od
 | `outdoor` | string | brak | Id pomieszczenia, którego temperatura jest pokazywana jako temperatura zewnętrzna |
 | `backgrounds` | obiekt | `{}` | Podkład do obrysowania dla piętra `{level_id: {url, left, top, width, opacity}}`, tylko w edytorze |
 | `vacuum` | obiekt | brak | Przestarzałe: `entity`, `room_sensor`; edytor przekształca w stację dokującą |
+| `style` | obiekt | `{}` | Kolory planu z zakładki Wygląd edytora, zobacz [Wygląd](PL-Editor-Look) |
+
+## Styl
+
+Kolory planu z zakładki [Wygląd](PL-Editor-Look) edytora. Każdy klucz jest opcjonalny i zawiera `"#rrggbb"`; nieustawiony klucz zachowuje wartość domyślną.
+
+| Klucz | Co koloruje | Domyślnie |
+|---|---|---|
+| `wall_day` / `wall_night` | Ściany (dzień / noc) | kolor podstawowy motywu |
+| `floor_day` / `floor_night` | Podłoga (dzień / noc) | biały / ciemnoniebieski |
+| `text_day` / `text_night` | Etykiety pomieszczeń i teksty (dzień / noc) | ciemny / jasny |
+| `accent` | Akcent przycisków i wyróżnień | kolor podstawowy motywu |
+| `lamp` | Światło, które nie zgłasza własnego koloru | kolor aktywnego światła z motywu, rozjaśniony |
+| `open` | Otwarte drzwi lub okno, otwarty zamek, oczekujący alarm | kolor aktywnego czujnika binarnego z motywu, w przeciwnym razie pomarańczowy |
+| `alarm` | Wyzwolony alarm | kolor wyzwolonego alarmu z motywu, w przeciwnym razie czerwony |
+| `blind` | Rolety | kolor zamkniętej osłony z motywu, w przeciwnym razie akcent |
+| `cold` / `hot` | Zimna i ciepła temperatura na etykietach pomieszczeń | niebieski / pomarańczowy |
 
 ## Piętra
 
@@ -43,7 +60,7 @@ Pomieszczenia, meble, urządzenia, czujniki i teksty przyjmują `level` z id pi�
 | `icon` | string | brak | Ikona `mdi:` dla nagłówka panelu pomieszczenia |
 | `temperature` | encja | null | Czujnik temperatury |
 | `humidity` | encja | null | Czujnik wilgotności |
-| `sheet_extra` | lista encji | `[]` | Dodatkowe encje dla panelu pomieszczenia |
+| `sheet_extra` | lista encji | `[]` | Dodatkowe encje dla panelu pomieszczenia; wpis może być szablonem zwracającym id encji ([Pomieszczenia](PL-Editor-Rooms)) |
 | `label_info` | lista | `temperature`, `humidity` | Co pokazuje etykieta: `temperature`, `humidity`, id encji lub szablony |
 | `label_name` | boolean | `true` | `false` ukrywa nazwę |
 | `label_hidden` | boolean | `false` | `true` ukrywa etykietę |
@@ -117,6 +134,8 @@ Meble, światła i stacja dokująca robota dzielą tę listę.
 | `active` | lista / `{"above": n}` | według rodzaju / domeny | Stany, które liczą się jako „pracuje” |
 | `text` | string | | Tekst pod ikoną, zawsze; może być szablonem |
 | `text_on` | string | | Tekst podczas pracy; może być szablonem |
+| `label_position` | string | `bottom` | Położenie etykiety: `bottom` (domyślnie), `top`, `left`, `right` |
+| `label_vertical` | bool | `false` | Obraca etykietę o 90 stopni (czytana od dołu do góry) |
 | `color`, `color_on` | kolor | kolor stanu | Kolor w spoczynku / podczas pracy |
 | `fx` | string | według rodzaju | Animacja pierścienia |
 | `progress`, `progress_total` | encja / minuty | | Źródło odliczania |

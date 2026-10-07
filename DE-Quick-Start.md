@@ -3,7 +3,7 @@
 Von null zu einem funktionierenden Grundriss in zehn Schritten. Voraussetzung ist, dass die Integration [installiert](DE-Installation) ist.
 
 1. **Öffne den Editor.** Klicke in der Seitenleiste auf **Grundriss** oder öffne `/fns-floorplan`.
-2. **Wechsle zu Räume.** Der Modusschalter oben bietet **Ausstattung** und **Räume**. Wähle **Räume**.
+2. **Wechsle zu Räume.** Die Reiter oben sind **Ausstattung**, **Räume** und **Aussehen**. Wähle **Räume**.
 3. **Füge einen Raum hinzu.** Öffne **Hinzufügen** und wähle **Raum**. Es erscheint ein Quadrat von 2 mal 2 Metern. Zieh die blauen Eckpunkte in die Form deines Raums, die halbtransparenten Punkte zwischen den Ecken fügen beim Ziehen eine Ecke hinzu. Details unter [Räume](DE-Editor-Rooms).
 4. **Benenne ihn.** Gib im Seitenpanel den Raumnamen ein und optional eine Temperatur- und eine Feuchtigkeitsentität.
 5. **Füge weitere Räume hinzu.** Schiebe sie nebeneinander, die Ecken rasten bis 15 cm Abstand an den Ecken der Nachbarn ein.
@@ -46,3 +46,4 @@ FNS Floorplan wurde von [NeonPlan 3D](https://github.com/Mastershort/neonplan3d)
 - Füge einen Saugroboter hinzu: [Saugroboter](DE-Robot-Vacuum).
 - Lege ein Grundrissbild unter den Plan und zeichne es nach: [Editor-Übersicht](DE-Editor#tracing-image).
 - Mehrere Etagen: [Editor-Übersicht](DE-Editor#levels-floors).
+- Ändere die Farben von Wänden, Böden, Beschriftungen und Zuständen im Reiter [Aussehen](DE-Editor-Look).

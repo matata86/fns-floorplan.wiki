@@ -59,7 +59,18 @@ Každá místnost má vlastní mnohoúhelník, takže stěna mezi dvěma místno
 | Ikona | Zobrazuje se v hlavičce [panelu místnosti](CS-Room-Panel) (`icon`) |
 | Teplota | Senzor teploty (`temperature`) |
 | Vlhkost | Senzor vlhkosti (`humidity`) |
-| Další entity | Entity pro panel místnosti (`sheet_extra`) |
+| Další entity | Entity pro panel místnosti (`sheet_extra`), každá na řádek; **Přidat entitu** pod polem ji vybere z Home Assistantu |
+
+Oba seznamy (další entity i údaje jmenovky) berou jeden záznam na řádek, s úvodní `- ` i bez ní. Berou také **šablonu**, která vypíše id entit – každé na řádek, jako seznam nebo oddělené čárkou. Šablona přes víc řádků je jeden záznam:
+
+```jinja
+{% if is_state("sun.sun", "above_horizon") -%}
+- light.terrace
+- switch.blinds
+{%- else -%}
+- light.night_lamp
+{%- endif %}
+```
 
 ## Jmenovka místnosti
 
@@ -67,7 +78,7 @@ Každá místnost ukazuje **jmenovku** (odznak) s názvem a hodnotami. Volby:
 
 | Klíč | Efekt |
 |------|-------|
-| `label_info` | Seznam toho, co zobrazit: `temperature`, `humidity`, id entit nebo šablony. Výchozí: teplota a vlhkost |
+| `label_info` | Seznam toho, co zobrazit: `temperature`, `humidity`, id entit nebo šablony. Výchozí: teplota a vlhkost. Ve formuláři přidá **Přidat entitu** entitu jako nový řádek |
 | `label_name: false` | Skryje název, hodnoty nechá |
 | `label_hidden: true` | Skryje celou jmenovku |
 | `label_rotation` | Otočí jmenovku (ve stupních) |

@@ -50,7 +50,7 @@ Add **Ceiling light**, **Pendant light**, **Panel**, **Table lamp**, **Wall ligh
 | `fireplace` | A flame that flickers while burning |
 | `generic` | "Other device": the entity's own icon, behaviour by domain (below) |
 
-Settings: `name`, `entity`, `active` (a list of states or `{"above": n}` that count as "running"), `text` (always shown under the icon), `text_on` (shown while running; both may be templates such as `{{ states('sensor.washer_time') }}`), `color` / `color_on` (idle / running colour; without them the state colour of your Home Assistant theme is used), `fx` (the ring animation: `ring`, `radar`, `comet`, `countdown`, `spin`, `orbit`, `breath`, `blink`, `heartbeat`, `shake`, `none`).
+Settings: `name`, `entity`, `active` (a list of states or `{"above": n}` that count as "running"), `text` (always shown under the icon), `text_on` (shown while running; both may be templates such as `{{ states('sensor.washer_time') }}`), `label_position` (`top`, `left`, `right`, default under the icon) and `label_vertical` (the label turned by 90 degrees), `color` / `color_on` (idle / running colour; without them the state colour of your Home Assistant theme is used), `fx` (the ring animation: `ring`, `radar`, `comet`, `countdown`, `spin`, `orbit`, `breath`, `blink`, `heartbeat`, `shake`, `none`).
 
 Text labels under the icon have a background in the style of the room badge (light by day, dark at night).
 
@@ -162,7 +162,7 @@ Every item (also doors and windows) accepts `tap_action`, `double_tap_action` an
 |----------|---------|
 | `toggle` | Toggle the entity |
 | `more-info` | Open the entity details |
-| `perform-action` | Call an action: `perform_action` and `data` |
+| `perform-action` | Call an action: `perform_action` (picked from the actions Home Assistant knows, with search) and `data` as one line of YAML, e.g. `entity_id: input_button.x` |
 | `navigate` | Go to `navigation_path` |
 | `url` | Open `url_path` |
 | `none` | Do nothing |

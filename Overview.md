@@ -29,6 +29,7 @@ Here you will find guides to the card and the editor and solutions to the most c
 - [Doors and windows](Editor-Openings)
 - [Items](Editor-Items)
 - [Rules](Editor-Rules)
+- [Look](Editor-Look)
 - [History and check](History)
 
 ## Robot vacuum

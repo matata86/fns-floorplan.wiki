@@ -29,6 +29,7 @@ Najdeš tu návody ke kartě a editoru i řešení nejčastějších problémů.
 - [Dveře a okna](CS-Editor-Openings)
 - [Položky](CS-Editor-Items)
 - [Pravidla](CS-Editor-Rules)
+- [Vzhled](CS-Editor-Look)
 - [Historie a kontrola](CS-History)
 
 ## Robotický vysavač

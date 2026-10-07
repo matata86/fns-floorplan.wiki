@@ -59,7 +59,18 @@ Each room has its own polygon, so a wall between two rooms is two walls on top o
 | Icon | Shown in the header of the [room panel](Room-Panel) (`icon`) |
 | Temperature | A temperature sensor (`temperature`) |
 | Humidity | A humidity sensor (`humidity`) |
-| Extra entities | Entities for the room panel (`sheet_extra`) |
+| Extra entities | Entities for the room panel (`sheet_extra`), one per line; **Add an entity** below the field picks one from Home Assistant |
+
+Both lists (extra entities and the label's details) take one entry per line, with or without a leading `- `. They also take a **template** that renders entity ids, one per line, as a list or separated by commas. A template over several lines is one entry:
+
+```jinja
+{% if is_state("sun.sun", "above_horizon") -%}
+- light.terrace
+- switch.blinds
+{%- else -%}
+- light.night_lamp
+{%- endif %}
+```
 
 ## Room label
 
@@ -67,7 +78,7 @@ Every room shows a **label** (a badge) with its name and the values. Options:
 
 | Key | Effect |
 |-----|--------|
-| `label_info` | A list of what to show: `temperature`, `humidity`, entity ids or templates. Default: temperature and humidity |
+| `label_info` | A list of what to show: `temperature`, `humidity`, entity ids or templates. Default: temperature and humidity. In the form, **Add an entity** adds an entity as a new line |
 | `label_name: false` | Hides the name, keeps the values |
 | `label_hidden: true` | Hides the whole label |
 | `label_rotation` | Rotates the label (degrees) |

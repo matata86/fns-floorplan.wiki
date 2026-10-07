@@ -22,6 +22,23 @@ Půdorys je jeden objekt JSON uložený v `.storage/fns_floorplan`. Editor ho č
 | `outdoor` | string | žádné | Id místnosti, jejíž teplota se zobrazuje jako venkovní teplota |
 | `backgrounds` | object | `{}` | Podkladový obrázek pro každé patro `{level_id: {url, left, top, width, opacity}}`, jen v editoru |
 | `vacuum` | object | žádné | Zastaralé: `entity`, `room_sensor`; editor ho převede na dok |
+| `style` | object | `{}` | Barvy půdorysu ze záložky Vzhled v editoru, viz [Vzhled](CS-Editor-Look) |
+
+## Styl
+
+Barvy půdorysu ze záložky [Vzhled](CS-Editor-Look) v editoru. Každý klíč je volitelný a obsahuje `"#rrggbb"`; nenastavený klíč si ponechá výchozí hodnotu.
+
+| Klíč | Co obarvuje | Výchozí |
+|---|---|---|
+| `wall_day` / `wall_night` | Stěny (den / noc) | primární barva motivu |
+| `floor_day` / `floor_night` | Podlaha (den / noc) | bílá / tmavě modrá |
+| `text_day` / `text_night` | Jmenovky místností a texty (den / noc) | tmavá / světlá |
+| `accent` | Akcent tlačítek a zvýraznění | primární barva motivu |
+| `lamp` | Světlo, které nehlásí vlastní barvu | barva aktivního světla z motivu, zesvětlená |
+| `open` | Otevřené dveře nebo okno, odemčený zámek, čekající alarm | barva aktivního binárního senzoru z motivu, jinak oranžová |
+| `alarm` | Spuštěný alarm | barva spuštěného alarmu z motivu, jinak červená |
+| `blind` | Rolety | barva zavřeného krytu z motivu, jinak akcent |
+| `cold` / `hot` | Chladná a teplá teplota na jmenovkách místností | modrá / oranžová |
 
 ## Patra
 
@@ -43,7 +60,7 @@ Místnosti, nábytek, zařízení, senzory a texty berou `level` s id patra; bez
 | `icon` | string | žádná | Ikona `mdi:` pro hlavičku panelu místnosti |
 | `temperature` | entity | null | Senzor teploty |
 | `humidity` | entity | null | Senzor vlhkosti |
-| `sheet_extra` | list of entities | `[]` | Další entity pro panel místnosti |
+| `sheet_extra` | list of entities | `[]` | Další entity pro panel místnosti; záznam může být šablona, která vypíše id entit ([Místnosti](CS-Editor-Rooms)) |
 | `label_info` | list | `temperature`, `humidity` | Co jmenovka ukazuje: `temperature`, `humidity`, id entit nebo šablony |
 | `label_name` | boolean | `true` | `false` skryje název |
 | `label_hidden` | boolean | `false` | `true` skryje jmenovku |
@@ -117,6 +134,8 @@ Nábytek, světla a dok robota sdílejí tento seznam.
 | `active` | list / `{"above": n}` | podle druhu / domény | Stavy, které se počítají jako „běží“ |
 | `text` | string | | Text pod ikonou, vždy; může být šablona |
 | `text_on` | string | | Text, když běží; může být šablona |
+| `label_position` | string | `bottom` | Pozice popisku: `bottom` (výchozí), `top`, `left`, `right` |
+| `label_vertical` | bool | `false` | Otočí popisek o 90 stupňů (čte se zdola nahoru) |
 | `color`, `color_on` | colour | barva stavu | Barva v klidu / za běhu |
 | `fx` | string | podle druhu | Animace kruhu |
 | `progress`, `progress_total` | entity / minutes | | Zdroj odpočtu |

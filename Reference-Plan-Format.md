@@ -22,6 +22,23 @@ The plan is one JSON object stored in `.storage/fns_floorplan`. The editor reads
 | `outdoor` | string | none | Id of the room whose temperature is shown as the outside temperature |
 | `backgrounds` | object | `{}` | Tracing image per floor `{level_id: {url, left, top, width, opacity}}`, editor only |
 | `vacuum` | object | none | Legacy: `entity`, `room_sensor`; converted to a dock by the editor |
+| `style` | object | `{}` | Plan colours from the editor's Look tab, see [Look](Editor-Look) |
+
+## Style
+
+Plan colours from the editor's [Look](Editor-Look) tab. Every key is optional and holds `"#rrggbb"`; an unset key keeps its default.
+
+| Key | What it colours | Default |
+|---|---|---|
+| `wall_day` / `wall_night` | Walls (day / night) | theme primary colour |
+| `floor_day` / `floor_night` | Floor (day / night) | white / dark blue |
+| `text_day` / `text_night` | Room labels and text (day / night) | dark / light |
+| `accent` | Accent of buttons and highlights | theme primary colour |
+| `lamp` | A light that reports no colour of its own | the theme colour of an active light, paled |
+| `open` | Open door or window, unlocked lock, pending alarm | the theme colour of an active binary sensor, else orange |
+| `alarm` | Triggered alarm | the theme colour of a triggered alarm, else red |
+| `blind` | Blinds | the theme colour of a closed cover, else the accent |
+| `cold` / `hot` | Cold and warm temperature in room labels | blue / orange |
 
 ## Levels
 
@@ -43,7 +60,7 @@ Rooms, furniture, devices, sensors and texts take `level` with the floor id; wit
 | `icon` | string | none | `mdi:` icon for the room panel header |
 | `temperature` | entity | null | Temperature sensor |
 | `humidity` | entity | null | Humidity sensor |
-| `sheet_extra` | list of entities | `[]` | Extra entities for the room panel |
+| `sheet_extra` | list of entities | `[]` | Extra entities for the room panel; an entry may be a template that renders entity ids ([Rooms](Editor-Rooms)) |
 | `label_info` | list | `temperature`, `humidity` | What the label shows: `temperature`, `humidity`, entity ids or templates |
 | `label_name` | boolean | `true` | `false` hides the name |
 | `label_hidden` | boolean | `false` | `true` hides the label |
@@ -117,6 +134,8 @@ Furniture, lights and the robot dock share this list.
 | `active` | list / `{"above": n}` | by kind / domain | States that count as running |
 | `text` | string | | Text under the icon, always; may be a template |
 | `text_on` | string | | Text while running; may be a template |
+| `label_position` | string | `bottom` | Label position: `bottom` (default), `top`, `left`, `right` |
+| `label_vertical` | bool | `false` | Turns the label by 90 degrees (reads bottom to top) |
 | `color`, `color_on` | colour | state colour | Idle / running colour |
 | `fx` | string | by kind | Ring animation |
 | `progress`, `progress_total` | entity / minutes | | Countdown source |

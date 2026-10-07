@@ -59,7 +59,18 @@ Każde pomieszczenie ma własny wielokąt, więc ściana między dwoma pomieszcz
 | Ikona | Pokazywana w nagłówku [panelu pomieszczenia](PL-Room-Panel) (`icon`) |
 | Temperatura | Czujnik temperatury (`temperature`) |
 | Wilgotność | Czujnik wilgotności (`humidity`) |
-| Dodatkowe encje | Encje do panelu pomieszczenia (`sheet_extra`) |
+| Dodatkowe encje | Encje do panelu pomieszczenia (`sheet_extra`), jedna w linii; **Dodaj encję** pod polem wybiera ją z Home Assistanta |
+
+Obie listy (dodatkowe encje i dane etykiety) przyjmują jeden wpis w wierszu, z początkowym `- ` lub bez. Przyjmują też **szablon**, który zwraca id encji – po jednym w wierszu, jako listę lub rozdzielone przecinkami. Szablon na kilka wierszy to jeden wpis:
+
+```jinja
+{% if is_state("sun.sun", "above_horizon") -%}
+- light.terrace
+- switch.blinds
+{%- else -%}
+- light.night_lamp
+{%- endif %}
+```
 
 ## Etykieta pomieszczenia
 
@@ -67,7 +78,7 @@ Każde pomieszczenie pokazuje **etykietę** (znacznik) z nazwą i wartościami. 
 
 | Klucz | Efekt |
 |-----|--------|
-| `label_info` | Lista tego, co pokazać: `temperature`, `humidity`, id encji lub szablony. Domyślnie: temperatura i wilgotność |
+| `label_info` | Lista tego, co pokazać: `temperature`, `humidity`, id encji lub szablony. Domyślnie: temperatura i wilgotność. W formularzu **Dodaj encję** dodaje encję jako nową linię |
 | `label_name: false` | Ukrywa nazwę, zostawia wartości |
 | `label_hidden: true` | Ukrywa całą etykietę |
 | `label_rotation` | Obraca etykietę (stopnie) |

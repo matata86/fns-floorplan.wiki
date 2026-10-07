@@ -22,6 +22,23 @@ Der Plan ist ein JSON-Objekt, das in `.storage/fns_floorplan` gespeichert wird. 
 | `outdoor` | string | keiner | ID des Raums, dessen Temperatur als Außentemperatur angezeigt wird |
 | `backgrounds` | object | `{}` | Vorlagenbild pro Etage `{level_id: {url, left, top, width, opacity}}`, nur im Editor |
 | `vacuum` | object | keiner | Veraltet: `entity`, `room_sensor`; wird vom Editor in eine Station umgewandelt |
+| `style` | object | `{}` | Farben des Plans aus dem Tab Aussehen des Editors, siehe [Aussehen](DE-Editor-Look) |
+
+## Stil
+
+Farben des Plans aus dem Tab [Aussehen](DE-Editor-Look) des Editors. Jeder Schlüssel ist optional und enthält `"#rrggbb"`; ein nicht gesetzter Schlüssel behält seinen Standard.
+
+| Schlüssel | Was er einfärbt | Standard |
+|---|---|---|
+| `wall_day` / `wall_night` | Wände (Tag / Nacht) | Primärfarbe des Designs |
+| `floor_day` / `floor_night` | Boden (Tag / Nacht) | weiß / dunkelblau |
+| `text_day` / `text_night` | Raumbeschriftungen und Texte (Tag / Nacht) | dunkel / hell |
+| `accent` | Akzent von Schaltflächen und Hervorhebungen | Primärfarbe des Designs |
+| `lamp` | Ein Licht, das keine eigene Farbe meldet | die Designfarbe eines aktiven Lichts, aufgehellt |
+| `open` | Offene Tür oder Fenster, entsperrtes Schloss, ausstehender Alarm | die Designfarbe eines aktiven Binärsensors, sonst Orange |
+| `alarm` | Ausgelöster Alarm | die Designfarbe eines ausgelösten Alarms, sonst Rot |
+| `blind` | Rollläden | die Designfarbe einer geschlossenen Abdeckung, sonst der Akzent |
+| `cold` / `hot` | Kalte und warme Temperatur auf Raumbeschriftungen | blau / orange |
 
 ## Etagen
 
@@ -43,7 +60,7 @@ Räume, Möbel, Geräte, Sensoren und Texte nehmen `level` mit der Etagen-ID; oh
 | `icon` | string | keines | `mdi:`-Symbol für die Kopfzeile des Raum-Panels |
 | `temperature` | entity | null | Temperatursensor |
 | `humidity` | entity | null | Feuchtigkeitssensor |
-| `sheet_extra` | list of entities | `[]` | Zusätzliche Entitäten für das Raum-Panel |
+| `sheet_extra` | list of entities | `[]` | Zusätzliche Entitäten für das Raum-Panel; ein Eintrag kann eine Vorlage sein, die Entitäts-IDs ausgibt ([Räume](DE-Editor-Rooms)) |
 | `label_info` | list | `temperature`, `humidity` | Was die Beschriftung zeigt: `temperature`, `humidity`, Entitäts-IDs oder Vorlagen |
 | `label_name` | boolean | `true` | `false` blendet den Namen aus |
 | `label_hidden` | boolean | `false` | `true` blendet die Beschriftung aus |
@@ -117,6 +134,8 @@ Möbel, Lichter und die Station des Roboters teilen sich diese Liste.
 | `active` | list / `{"above": n}` | nach Art / Domain | Zustände, die als „läuft“ zählen |
 | `text` | string | | Text unter dem Symbol, immer; kann eine Vorlage sein |
 | `text_on` | string | | Text, solange es läuft; kann eine Vorlage sein |
+| `label_position` | string | `bottom` | Position der Beschriftung: `bottom` (Standard), `top`, `left`, `right` |
+| `label_vertical` | bool | `false` | Dreht die Beschriftung um 90 Grad (von unten nach oben lesbar) |
 | `color`, `color_on` | colour | Zustandsfarbe | Farbe im Ruhezustand / beim Laufen |
 | `fx` | string | nach Art | Ringanimation |
 | `progress`, `progress_total` | entity / minutes | | Quelle des Countdowns |

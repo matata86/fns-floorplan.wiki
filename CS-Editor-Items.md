@@ -50,7 +50,7 @@ Přidej **Stropní světlo**, **Závěsné světlo**, **Panel**, **Lampičku**, 
 | `fireplace` | Plamen, který při hoření mihotá |
 | `generic` | „Jiné zařízení“: vlastní ikona entity, chování podle domény (viz níže) |
 
-Nastavení: `name`, `entity`, `active` (seznam stavů nebo `{"above": n}`, které se počítají jako „běží“), `text` (vždy zobrazený pod ikonou), `text_on` (zobrazený, když běží; oba mohou být šablony jako `{{ states('sensor.washer_time') }}`), `color` / `color_on` (barva v klidu / za běhu; bez nich se použije barva stavu z motivu tvého Home Assistantu), `fx` (animace kruhu: `ring`, `radar`, `comet`, `countdown`, `spin`, `orbit`, `breath`, `blink`, `heartbeat`, `shake`, `none`).
+Nastavení: `name`, `entity`, `active` (seznam stavů nebo `{"above": n}`, které se počítají jako „běží“), `text` (vždy zobrazený pod ikonou), `text_on` (zobrazený, když běží; oba mohou být šablony jako `{{ states('sensor.washer_time') }}`), `label_position` (`top`, `left`, `right`, výchozí je pod ikonou) a `label_vertical` (popisek otočený o 90 stupňů), `color` / `color_on` (barva v klidu / za běhu; bez nich se použije barva stavu z motivu tvého Home Assistantu), `fx` (animace kruhu: `ring`, `radar`, `comet`, `countdown`, `spin`, `orbit`, `breath`, `blink`, `heartbeat`, `shake`, `none`).
 
 Textové štítky pod ikonou mají pozadí ve stylu jmenovky místnosti (ve dne světlé, v noci tmavé).
 
@@ -162,7 +162,7 @@ Každá položka (i dveře a okna) přijímá `tap_action`, `double_tap_action` 
 |----------|--------|
 | `toggle` | Přepne entitu |
 | `more-info` | Otevře detail entity |
-| `perform-action` | Zavolá akci: `perform_action` a `data` |
+| `perform-action` | Zavolá akci: `perform_action` (výběr z akcí, které Home Assistant zná, s vyhledáváním) a `data` jako jeden řádek YAML, např. `entity_id: input_button.x` |
 | `navigate` | Přejde na `navigation_path` |
 | `url` | Otevře `url_path` |
 | `none` | Nedělá nic |

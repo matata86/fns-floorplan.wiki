@@ -29,6 +29,7 @@ Hier findest du Anleitungen zu Karte und Editor und Lösungen für die häufigst
 - [Türen und Fenster](DE-Editor-Openings)
 - [Elemente](DE-Editor-Items)
 - [Regeln](DE-Editor-Rules)
+- [Aussehen](DE-Editor-Look)
 - [Verlauf und Prüfung](DE-History)
 
 ## Saugroboter
