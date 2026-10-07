@@ -2,7 +2,9 @@
 
 Every release is listed with notes in the [GitHub releases](https://github.com/matata86/fns-floorplan/releases). This page summarises the 0.6.x line by theme.
 
-## 1.0.11 – 1.0.18
+## 1.0.11 – 1.0.20
+
+- Room panel: the thermostat's target temperature sits in the tile row; lights are always plain tiles (no Mushroom card; a switch among the lights now toggles from its icon); the panel only refreshes a tile when its own entity changed, so it no longer lags.
 
 - Room panel: media players and remotes have their own section **Media** (with a volume slider), robot vacuums and lawn mowers the section **Robots**.
 - Editor: an icon chosen in a rule's icon picker after searching is kept, and the form keeps its scroll position when a field changes the page height either way.
@@ -10,7 +12,6 @@ Every release is listed with notes in the [GitHub releases](https://github.com/m
 - Room panel: media players and robot vacuums take the full width in one row (volume and buttons next to the name); windows and doors show when they were last open instead of their state; the PIR and water leak sensors placed in the room are listed under Sensors (with their state and when it last changed).
 - Room panel: windows, doors and placed sensors with a time of last change take the full width so the text is not cut off.
 - Room panel: windows, doors and placed sensors show only the time of the last change (the icon shows the state) and sit two in a row again.
-- Furniture with an entity runs like an appliance badge: icon colour (`color_on`), icon animation and the circle animation while the entity runs; see [Items](Editor-Items#furniture).
 
 ## 1.0.1 to 1.0.9
 
